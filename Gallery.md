@@ -1,6 +1,10 @@
+>![](https://github.com/INeido/dots/blob/main/samples/sample1.png?raw=true)
+>
+>Desktop
+
 >![](https://github.com/INeido/dots/blob/main/samples/sample2.png?raw=true)
 >
->VS Code in fullscreen
+>Work environment
 
 >![](https://github.com/INeido/dots/blob/main/samples/sample3.png?raw=true)
 >
