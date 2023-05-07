@@ -1,8 +1,6 @@
-## Setup
-
 NOTE: The following instructions require Arch and AwesomeWM to be installed!
 
-### Manual
+## Manual
 
 1. Clone the package.
     ```bash
@@ -64,7 +62,7 @@ A few more things to watch out for.
 </details>
 
 
-### Tips & Tricks
+## Tips & Tricks
 
 1. Installing yay.
     ```bash
