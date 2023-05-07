@@ -18,7 +18,7 @@ Clone the package and run the installscript.
 ```bash
 git clone https://github.com/INeido/dots
 sh -c "$(cat ./dots/install.sh)" 
-
+```
 
 ## Tips & Tricks
 
