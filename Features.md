@@ -1,12 +1,10 @@
-## Features
-
-### Functions
+## Functions
 
 
 
-### Widgets
+## Widgets
 
-#### Music widget
+### Music widget
 
 This widget is visible in the dashboard with the cover art and media buttons.
 
@@ -35,21 +33,21 @@ You can interact with the minimal music widget in the top panel using:
 
 </details>
 
-#### Pacman widget
+### Pacman widget
 
 Minimalistic pacman widget showing the number of pending updates.
 Click it to run the updates.
 
 ![](https://github.com/INeido/dots/blob/main/samples/feature2.png?raw=true)
 
-#### Dashboard
+### Dashboard
 
 A collection of widgets to conwey important information.
 
 ![](https://github.com/INeido/dots/blob/main/samples/feature3.png?raw=true)
 
 
-#### Powermenu
+### Powermenu
 
 A quick menu to turn off, restart or log off the computer.
 
