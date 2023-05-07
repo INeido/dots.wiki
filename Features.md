@@ -1,6 +1,12 @@
 ## Functions
 
-
+- Highly customizable settings
+- Multihead support
+- Dynamic wallpapers (different per tag)
+- Smart wallpaper and icon caching
+- Dashboard
+- Lockscreen with [PAM](https://github.com/RMTT/lua-pam) integration
+- Notification center
 
 ## Widgets
 
