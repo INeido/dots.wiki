@@ -13,7 +13,7 @@ Choose one of the below options and run it in your terminal to start the install
 ### Possible Errors
 
 >:: awesome-git and awesome are in conflict
->exit status 1
+
 If you have `awesome` already installed, deinstall it using `sudo pacman -R awesome`. These configs require awesome-git.
 
 ## Manual
