@@ -1,6 +1,5 @@
-## Keybinds
 
-### Global
+## Global
 | Task | Bind |
 | ---- | ---- |
 | Reload AwesomeWM | mod + control + r |
@@ -12,14 +11,14 @@
 | Selection screenshot | mod + r |
 | Color picker | mod + c |
 
-### Apps
+## Apps
 | Task | Bind |
 | ---- | ---- |
 | Run File Explorer | mod + e |
 | Run Rofi drun | mod + space |
 | Run Terminal | mod + return |
 
-### Client
+## Client
 | Task | Bind |
 | ---- | ---- |
 | Toggle Fullscreen | mod + f |
@@ -33,7 +32,7 @@
 | Move to next screen | mod + v |
 | Move to tag | mod + shift + \<tag number> |
 
-### Tag & Layout
+## Tag & Layout
 | Task | Bind |
 | ---- | ---- |
 | Previous Tag | mod + left_arrow |
