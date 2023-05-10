@@ -94,6 +94,8 @@ Retart the daemon
 sudo systemctl daemon-reload
 ```
 
+***
+
 ## Finishing Touches
 
 ### Set DPI
