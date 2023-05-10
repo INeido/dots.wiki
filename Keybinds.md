@@ -11,12 +11,16 @@
 | Selection screenshot | mod + r |
 | Color picker | mod + c |
 
+***
+
 ## Apps
 | Task | Bind |
 | ---- | ---- |
 | Run File Explorer | mod + e |
 | Run Rofi drun | mod + space |
 | Run Terminal | mod + return |
+
+***
 
 ## Client
 | Task | Bind |
@@ -31,6 +35,8 @@
 | Resie | mod + mouse3 |
 | Move to next screen | mod + v |
 | Move to tag | mod + shift + \<tag number> |
+
+***
 
 ## Tag & Layout
 | Task | Bind |
