@@ -18,6 +18,8 @@ When done, scroll down to the Finishing Touches.
 
 If you have `awesome` already installed, deinstall it using `sudo pacman -R awesome`. These configs require awesome-git.
 
+***
+
 ## Manual
 
 This guide will help you to manually install the dependencies, packages, and settings needed for this project.
