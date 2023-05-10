@@ -2,7 +2,7 @@ NOTE: The following instructions require Arch to be installed!
 
 ## Script
 
-Choose one of the below options and run it in your terminal to start the installscript.
+Choose one of the below options and run it in your terminal to start the installscript and follow the instructions.
 
 | Method | Command |
 | ------ | --------|
@@ -10,6 +10,7 @@ Choose one of the below options and run it in your terminal to start the install
 | **wget** | `sh -c "$(wget -O- https://raw.githubusercontent.com/INeido/dots/master/install.sh)"` |
 | **fetch** | `sh -c "$(fetch -o - https://raw.githubusercontent.com/INeido/dots/master/install.sh)"` |
 
+### Possible Errors
 ### Possible Errors
 
 >:: awesome-git and awesome are in conflict
