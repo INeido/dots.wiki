@@ -7,6 +7,7 @@
 - Dashboard
 - Lockscreen with [PAM](https://github.com/RMTT/lua-pam) integration
 - Notification center
+- GTK Theme
 
 ## Widgets
 
