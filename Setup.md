@@ -1,6 +1,17 @@
 NOTE: The following instructions require Arch to be installed!
 
-## Automatic
+## Prerequisites
+
+I would advise running the script on a freshly installed arch system. Previous settings or software could conflict with this rice.
+
+If you are totally new to linux and arch, here is a very quick rundown:
+* Download [Arch](https://www.archlinux.de/download).
+* Create an installation medium using [Balena](https://etcher.balena.io/) or [Rufus](https://rufus.ie/de/) and boot to it.
+* Start [Archinstall](https://github.com/archlinux/archinstall) and watch out for these settings:
+  * For Audio select [pulseaudio](https://github.com/pulseaudio/pulseaudio).
+  * For Profile select desktop and then [xorg](https://github.com/XQuartz/xorg-server) as well as your graphics drivers.
+* Everything else can be set to your liking. Run the installer and once done you can reboot and proceed with ricing.
+
 ## Automatic
 
 Choose one of the below options and run it in your terminal to start the installscript and follow the instructions.
@@ -98,6 +109,7 @@ Enter `Xft.dpi: <your DPI>` and save.
 
 Of course, you can also just set a custom DPI if you prefer your GUI a little bit zoomed.
 
+### Set DPI
 ### Edit the settings
 This rice comes with an extensive settings file to configure it to your needs. There are a few places where adjustments are necessary.
 
