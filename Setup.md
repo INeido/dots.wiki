@@ -1,6 +1,7 @@
 NOTE: The following instructions require Arch to be installed!
 
 ## Automatic
+## Automatic
 
 Choose one of the below options and run it in your terminal to start the installscript and follow the instructions.
 
