@@ -6,11 +6,12 @@ Choose one of the below options and run it in your terminal to start the install
 
 | Method | Command |
 | ------ | --------|
+| **curl** (shortened) | `sh -c "$(curl -fsSL https://neido.de/dots.sh)"` |
 | **curl** | `sh -c "$(curl -fsSL https://raw.githubusercontent.com/INeido/dots/master/install.sh)"` |
 | **wget** | `sh -c "$(wget -O- https://raw.githubusercontent.com/INeido/dots/master/install.sh)"` |
 | **fetch** | `sh -c "$(fetch -o - https://raw.githubusercontent.com/INeido/dots/master/install.sh)"` |
 
-When done, scroll down to the Finishing Touches.
+When done, scroll down to the [Finishing Touches](#finish).
 
 ### Possible Errors
 
@@ -44,20 +45,7 @@ makepkg -si
 The following packages are required for this project and can be installed like so:
 
 ```bash
-yay -S --noconfirm --needed awesome-git rofi lolcat neofetch playerctl brightnessctl acpi ttf-font-awesome ttf-fira-code imagemagick networkmanager maim xclip papirus-icon-theme pacman-contrib picom lxsession
-```
-
-### Install Optional Packages
-The following packages are optional and can be installed if you need them:
-
-```bash
-discord vlc steam signal-desktop remmina bitwarden lutris virt-manager python freerdp network-manager-applet networkmanager-openvpn
-```
-
-To install them, run the following command:
-
-```bash
-yay -S --needed <package-name>
+yay -S --noconfirm --needed awesome-git zsh awesome-git rofi lolcat neofetch playerctl brightnessctl upower acpi ttf-font-awesome ttf-fira-code imagemagick networkmanager maim xclip papirus-icon-theme pacman-contrib picom lxsession code htop nemo qutebrowser alacritty spotify-launcher thefuck
 ```
 
 ### Install Dotfiles
@@ -95,7 +83,7 @@ sudo systemctl daemon-reload
 ```
 
 ***
-
+<a id="finish"></a>
 ## Finishing Touches
 
 ### Set DPI
@@ -107,8 +95,10 @@ nano .Xresources
 
 Enter `Xft.dpi: <your DPI>` and save.
 
+Of course, you can also just set a custom DPI if you prefer your GUI a little bit zoomed.
+
 ### Edit the settings
-This rice comes with an extensive settings file to configure it to you needs. There are a few places where adjustments are neccessary.
+This rice comes with an extensive settings file to configure it to your needs. There are a few places where adjustments are necessary.
 
 Open `~/.config/awesome/config/settings.lua` in your preferred editor.
 
