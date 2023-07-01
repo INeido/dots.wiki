@@ -1,5 +1,3 @@
-NOTE: The following instructions require Arch to be installed!
-
 ## Prerequisites
 
 I would advise running the script on a freshly installed arch system. Previous settings or software could conflict with this rice.
@@ -109,7 +107,13 @@ Enter `Xft.dpi: <your DPI>` and save.
 
 Of course, you can also just set a custom DPI if you prefer your GUI a little bit zoomed.
 
-### Set DPI
+### Adjust audio
+To adjust your audio settings you can use a handy little package called [pulsemixer](https://github.com/GeorgeFilipkin/pulsemixer).
+Install it using:
+```bash
+yay -S pulsemixer
+```
+
 ### Edit the settings
 This rice comes with an extensive settings file to configure it to your needs. There are a few places where adjustments are necessary.
 
